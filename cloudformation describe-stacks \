@@ -1,0 +1,100 @@
+{
+    "Stacks": [
+        {
+            "StackId": "arn:aws:cloudformation:ap-south-1:249215389368:stack/eksctl-brain-tasks-cluster-cluster/8fcdfa20-9a09-11f1-a3eb-069bab0d86a7",
+            "StackName": "eksctl-brain-tasks-cluster-cluster",
+            "Description": "EKS cluster (dedicated VPC: true, dedicated IAM: true) [created and managed by eksctl]",
+            "CreationTime": "2026-08-17T07:02:08.360000+00:00",
+            "DeletionTime": "2026-08-17T08:19:44.416000+00:00",
+            "RollbackConfiguration": {},
+            "StackStatus": "DELETE_FAILED",
+            "StackStatusReason": "The following resource(s) failed to delete: [ControlPlane]. ",
+            "DisableRollback": false,
+            "NotificationARNs": [],
+            "Capabilities": [
+                "CAPABILITY_IAM"
+            ],
+            "Outputs": [
+                {
+                    "OutputKey": "SubnetsPrivate",
+                    "OutputValue": "subnet-0270681f338238049,subnet-01f90a6b0bea62afb,subnet-09d62ed38758609e9",
+                    "ExportName": "eksctl-brain-tasks-cluster-cluster::SubnetsPrivate"
+                },
+                {
+                    "OutputKey": "SubnetsPublic",
+                    "OutputValue": "subnet-04db6aa02186ec931,subnet-0f89234d021dc4891,subnet-08e40961853f72ea4",
+                    "ExportName": "eksctl-brain-tasks-cluster-cluster::SubnetsPublic"
+                },
+                {
+                    "OutputKey": "FeatureNATMode",
+                    "OutputValue": "Single"
+                },
+                {
+                    "OutputKey": "Endpoint",
+                    "OutputValue": "https://B43366D6E10BA41AAD93061ED40A6D42.gr7.ap-south-1.eks.amazonaws.com",
+                    "ExportName": "eksctl-brain-tasks-cluster-cluster::Endpoint"
+                },
+                {
+                    "OutputKey": "ServiceRoleARN",
+                    "OutputValue": "arn:aws:iam::249215389368:role/eksctl-brain-tasks-cluster-cluster-ServiceRole-NYuy27HriNha",
+                    "ExportName": "eksctl-brain-tasks-cluster-cluster::ServiceRoleARN"
+                },
+                {
+                    "OutputKey": "SharedNodeSecurityGroup",
+                    "OutputValue": "sg-033196fb59424d4e7",
+                    "ExportName": "eksctl-brain-tasks-cluster-cluster::SharedNodeSecurityGroup"
+                },
+                {
+                    "OutputKey": "VPC",
+                    "OutputValue": "vpc-0d289bf489a2566c6",
+                    "ExportName": "eksctl-brain-tasks-cluster-cluster::VPC"
+                },
+                {
+                    "OutputKey": "ClusterSecurityGroupId",
+                    "OutputValue": "sg-07b867da691455239",
+                    "ExportName": "eksctl-brain-tasks-cluster-cluster::ClusterSecurityGroupId"
+                },
+                {
+                    "OutputKey": "ClusterStackName",
+                    "OutputValue": "eksctl-brain-tasks-cluster-cluster"
+                },
+                {
+                    "OutputKey": "CertificateAuthorityData",
+                    "OutputValue": "LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSUREakNDQWZhZ0F3SUJBZ0lSQUt6b21xdVB4U211N1pSZEprUmZqYnd3RFFZSktvWklodmNOQVFFTEJRQXcKRlRFVE1CRUdBMVVFQXhNS2EzVmlaWEp1WlhSbGN6QWVGdzB5TmpBNE1UY3dOekF5TkRSYUZ3MHpOakE0TVRRdwpOekF5TkRSYU1CVXhFekFSQmdOVkJBTVRDbXQxWW1WeWJtVjBaWE13Z2dFaU1BMEdDU3FHU0liM0RRRUJBUVVBCkE0SUJEd0F3Z2dFS0FvSUJBUURCd25BZTVKby9GRHRrY1owRmNWRDkrK0xwcy8zNGhObzdIK2pJWDNIQzlrZlAKMXFsVFRNWEJKc1NIQnNDUzhZTnY4V055UW8wYk9KdVlxSzU2em9mNWM1cndGanUwT3BCSzFoM0x3MlBiT1I2QwptWkxDR0NSS1Uwbnl1T2YrRVZxM1RLL3pDSk9YWTJXOUN5RllaNkh2RktzdHUwODBlMHk2dUFTSzY2RDJaYVVVClJsMEpDL2xLMkpDQ28vb1FBaGxQRk1PT1duZzlOVnNSTFVDUS9pSUpSOFk1YWszQTZTZm1NaUU4aXpjc2F0OFUKTmY3UE5kaWhGVG5pU2FYNktra0QzRXY1a2hKSW1lNmp0SUFFVzF5YkZXNVAwY0hZd09WSXdSR0x0aEcyWGx2eApIZ3B2bnVQMTFTSU4vbE5UbWVULzRxalIzaDA4OXF2dm1hbEg1TU1WQWdNQkFBR2pXVEJYTUE0R0ExVWREd0VCCi93UUVBd0lDcERBUEJnTlZIUk1CQWY4RUJUQURBUUgvTUIwR0ExVWREZ1FXQkJUTkN4QU9qRzd4UEhUTkVwOHcKNjNSSWtiNkYzVEFWQmdOVkhSRUVEakFNZ2dwcmRXSmxjbTVsZEdWek1BMEdDU3FHU0liM0RRRUJDd1VBQTRJQgpBUUNxcG80bzBhU0tvNWJ0Rnl0WEFIU24wTE9jS2x6bW9GZzhpU2lmRlg3Y3dCcFVxaFp1QVIzQ0Fva08wSGNVCm44aTJiSVpXSVdNSUloeG9sSE1BRXJUeXlEQldRbFJobHJsVWFhNDRaM3AwK0k2Q0JITm55NHhYVS9qUlgzUGIKSjdmMXRWZmhwdkhiVGU0OVNoaWVpV1ZTZlhCUk9NYXNScVpOWHBPMExIWVAvZDJUN1BjSjA1SkVLMzFkcW5uNwpFeDUyQUFxeURjaUJJNFREODFrbG5sTHVZSmJtTEptTWFsdTlsS1pSSXRBRVdrbndJeDJEUS9kb3RtYm9rc2FSCkNWQ2pEM2xrcTdINGhGclZBWk9rS3JRS01uTTJlaFNtM3B4SGgzQnNFSXRsREQ3Uys2ZzlWTHk4ejdUNWVpV1AKWExHcWdjQzV6VkltVUNJYWVKSVdTOUVKCi0tLS0tRU5EIENFUlRJRklDQVRFLS0tLS0K"
+                },
+                {
+                    "OutputKey": "SecurityGroup",
+                    "OutputValue": "sg-011fe1a9fe9762fa6",
+                    "ExportName": "eksctl-brain-tasks-cluster-cluster::SecurityGroup"
+                },
+                {
+                    "OutputKey": "ARN",
+                    "OutputValue": "arn:aws:eks:ap-south-1:249215389368:cluster/brain-tasks-cluster",
+                    "ExportName": "eksctl-brain-tasks-cluster-cluster::ARN"
+                }
+            ],
+            "Tags": [
+                {
+                    "Key": "alpha.eksctl.io/cluster-name",
+                    "Value": "brain-tasks-cluster"
+                },
+                {
+                    "Key": "eksctl.cluster.k8s.io/v1alpha1/cluster-name",
+                    "Value": "brain-tasks-cluster"
+                },
+                {
+                    "Key": "alpha.eksctl.io/cluster-oidc-enabled",
+                    "Value": "false"
+                },
+                {
+                    "Key": "alpha.eksctl.io/eksctl-version",
+                    "Value": "0.230.0"
+                }
+            ],
+            "EnableTerminationProtection": false,
+            "DriftInformation": {
+                "StackDriftStatus": "NOT_CHECKED"
+            }
+        }
+    ]
+}
